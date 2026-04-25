@@ -1,0 +1,14 @@
+{
+  "name": "Single Click Play",
+  "description": "Play Spotify tracks with a single click instead of double click.",
+  "preview": "preview.png",
+  "main": "singleClickPlay.js",
+  "readme": "README.md",
+  "authors": [
+    {
+      "name": "remn9k",
+      "url": "https://github.com/remn9k"
+    }
+  ],
+  "tags": ["playback", "ui", "interaction"]
+}
